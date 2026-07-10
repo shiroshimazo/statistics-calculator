@@ -14,17 +14,17 @@ stop. The user reviews, commits, and pushes the checkpoint before sending
 
 ## TODO 2 — Design system, shell, and routing
 
-- [ ] Replace the starter UI and empty placeholder files with valid App Router pages.
-- [ ] Add `/`, `/ungrouped-data`, and `/grouped-data` routes.
-- [ ] Implement the DESIGN.md typography, tokens, sidebar, mobile navigation, footer, metadata, and app icon.
-- [ ] Verify keyboard navigation and responsive layouts at 375px and desktop widths.
+- [x] Replace the starter UI and empty placeholder files with valid App Router pages.
+- [x] Add `/`, `/ungrouped-data`, and `/grouped-data` routes.
+- [x] Implement the DESIGN.md typography, tokens, sidebar, mobile navigation, footer, metadata, and app icon.
+- [x] Verify keyboard navigation and responsive layouts at 375px and desktop widths.
 
 ## TODO 3 — Ungrouped statistics engine
 
-- [ ] Parse and validate comma, whitespace, and newline-separated finite numbers.
-- [ ] Calculate mean, median, mode, range, quartiles, population/sample variance, and standard deviation.
-- [ ] Return structured beginner-friendly calculation steps.
-- [ ] Cover valid, edge, and invalid inputs with unit tests.
+- [x] Parse and validate comma, whitespace, and newline-separated finite numbers.
+- [x] Calculate mean, median, mode, range, quartiles, population/sample variance, and standard deviation.
+- [x] Return structured beginner-friendly calculation steps.
+- [x] Cover valid, edge, and invalid inputs with unit tests.
 
 ## TODO 4 — Ungrouped calculator UI
 
