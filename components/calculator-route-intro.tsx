@@ -1,4 +1,5 @@
 import Link from "next/link";
+import type { ReactNode } from "react";
 
 type CalculatorRouteIntroProps = {
   index: string;
@@ -7,6 +8,7 @@ type CalculatorRouteIntroProps = {
   inputDescription: string;
   example: string;
   learningPoints: readonly string[];
+  children?: ReactNode;
 };
 
 export function CalculatorRouteIntro({
@@ -16,6 +18,7 @@ export function CalculatorRouteIntro({
   inputDescription,
   example,
   learningPoints,
+  children,
 }: CalculatorRouteIntroProps) {
   return (
     <div className="px-4 py-12 sm:px-6 sm:py-16 lg:px-10 lg:py-20 xl:px-16">
@@ -45,9 +48,12 @@ export function CalculatorRouteIntro({
             <div className="mt-8 border-y border-border py-6 font-mono text-base text-ink-secondary">
               {example}
             </div>
-            <p className="mt-6 text-sm leading-6 text-muted">
-              The interactive workspace is scaffolded here and will be connected to the calculation engine in its dedicated checkpoint.
-            </p>
+            {children ?? (
+              <p className="mt-6 text-sm leading-6 text-muted">
+                The interactive workspace is scaffolded here and will be connected to the calculation
+                engine in its dedicated checkpoint.
+              </p>
+            )}
           </section>
 
           <section className="rounded-2xl border border-border bg-surface-subtle p-5 sm:p-7">

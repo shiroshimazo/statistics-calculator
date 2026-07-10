@@ -28,10 +28,10 @@ stop. The user reviews, commits, and pushes the checkpoint before sending
 
 ## TODO 4 — Ungrouped calculator UI
 
-- [ ] Build input, variance selector, example, calculate, reset, copy, and CSV actions.
-- [ ] Show result summaries and selectable step-by-step explanations.
-- [ ] Add accessible error handling, focus management, and live result announcements.
-- [ ] Cover the workflow with component tests.
+- [x] Build input, variance selector, example, calculate, reset, copy, and CSV actions.
+- [x] Show result summaries and selectable step-by-step explanations.
+- [x] Add accessible error handling, focus management, and live result announcements.
+- [x] Cover the workflow with component tests.
 
 ## TODO 5 — Grouped statistics engine
 

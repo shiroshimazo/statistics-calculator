@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import { CalculatorRouteIntro } from "@/components/calculator-route-intro";
+import { UngroupedCalculator } from "@/components/ungrouped-calculator";
 
 export const metadata: Metadata = {
   title: "Ungrouped Data Calculator",
@@ -20,6 +21,8 @@ export default function UngroupedDataPage() {
         "Count repeated values to identify one or more modes.",
         "Compare population and sample variance calculations.",
       ]}
-    />
+    >
+      <UngroupedCalculator initialExample="4, 7, 7, 9, 13" />
+    </CalculatorRouteIntro>
   );
 }
